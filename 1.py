@@ -1,0 +1,19 @@
+#1
+tuple1=("Azizbek","Shodiyor","Mustafo","Muhamadamin","Shoptoli")
+print(tuple1[1])
+print(tuple1[0])
+#2
+print(tuple1.index("Azizbek"))
+#3
+set1={"Azizbek","Shodiyor","Mustafo","Muhamadamin","Shoptoli"}
+set1.add("Abu")
+print(set1)
+#4
+set2={"Uvays","Asror","Ism","Mustafo"}
+kesish=set1.intersection(set2)
+print(kesish)
+farq=set1.difference(set2)
+print(farq)
+#5
+for ism in set1:
+    print(ism)
